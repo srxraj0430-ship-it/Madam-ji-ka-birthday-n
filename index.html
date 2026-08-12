@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For My Madam Ji ♡</title>
+<style>
+:root{--pink:#e6327b;--pink2:#f28bb4;--rose:#a94f72;--deep:#3c2631;--cream:#fffaf7;--paper:#fffdf9;--line:#ead8df;--shadow:0 24px 70px rgba(83,35,58,.16)}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#e9dfe4;color:var(--deep);font-family:Georgia,serif}body{overflow-x:hidden}.page{display:none;min-height:100svh;padding:26px 16px 70px;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 0,#fff 0 24%,transparent 52%),radial-gradient(circle at 100% 100%,#ffe3ef 0 18%,transparent 45%),#fff8fb}.page.active{display:block;animation:in .55s ease both}@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.eyebrow{text-align:center;text-transform:uppercase;letter-spacing:4px;font:600 10px Arial;color:#b77b91;margin:4px 0 14px}h1.title{text-align:center;color:#38242f;font-size:clamp(42px,12vw,70px);line-height:.98;margin:10px auto 12px}.script{font-family:cursive;color:#b55479;font-weight:500}.sub{text-align:center;line-height:1.8;color:#755f69;max-width:600px;margin:12px auto 20px}.btn{display:block;width:min(540px,100%);margin:20px auto 0;padding:16px 18px;border:0;border-radius:17px;background:linear-gradient(135deg,#ed3a83,#d9276d);color:#fff;font:bold 12px Arial;letter-spacing:1px;box-shadow:0 7px 0 #a92258,0 15px 30px rgba(217,39,109,.16);cursor:pointer}.btn:active{transform:translateY(4px);box-shadow:0 3px 0 #a92258}.locked{opacity:.42;pointer-events:none}.ready{opacity:1;pointer-events:auto}.navdots{text-align:center;color:#d68da7;letter-spacing:7px;margin:28px 0 0;font-size:13px}
+/* premium music player — vinyl / glass style */
+.music{max-width:590px;margin:24px auto 28px;padding:12px 14px;border-radius:28px;background:linear-gradient(135deg,#19131b,#30202d 58%,#1b151d);color:#fff;border:1px solid rgba(255,255,255,.14);box-shadow:0 22px 60px rgba(54,19,42,.28);display:flex;gap:13px;align-items:center;position:relative;overflow:hidden}
+.music:before{content:"";position:absolute;inset:-60%;background:conic-gradient(from 90deg,transparent,#ff77ad22,transparent 25%,#fff10d,transparent 55%);animation:musicGlow 8s linear infinite;pointer-events:none}
+@keyframes musicGlow{to{transform:rotate(360deg)}}
+.music>*{position:relative;z-index:1}
+.disc{width:58px;height:58px;border-radius:50%;flex:none;background:radial-gradient(circle,#ffd4e5 0 7%,#ef4f92 8% 14%,#171219 15% 31%,#e94a91 32% 35%,#171219 36% 56%,#3c2a3a 57% 61%,#0f0c11 62%);box-shadow:0 0 0 5px #ffffff10,0 8px 22px #0008;position:relative;animation:spin 4.8s linear infinite paused}
+.disc:before{content:"";position:absolute;inset:24px;border-radius:50%;background:#ff9ec3;box-shadow:0 0 0 3px #fff4}
+.disc:after{content:"";position:absolute;left:6px;right:6px;top:9px;height:7px;border-radius:50%;background:#ffffff22;transform:rotate(-22deg)}
+.music.playing .disc{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mmeta{flex:1;min-width:0}
+.mmeta b{display:block;font:700 13px Arial;letter-spacing:.3px}
+.mmeta small{display:block;color:#d8c9d4;font:10px Arial;margin-top:4px}
+.wave{display:flex;gap:3px;align-items:center;height:18px;margin-top:8px}
+.wave i{display:block;width:3px;border-radius:5px;background:linear-gradient(#ffb4d2,#e83f86);height:6px;animation:bars 1s ease-in-out infinite alternate paused}
+.wave i:nth-child(2n){height:13px;animation-delay:.12s}.wave i:nth-child(3n){height:18px;animation-delay:.22s}
+.music.playing .wave i{animation-play-state:running}
+@keyframes bars{to{transform:scaleY(.35)}}
+.music .play{width:46px;height:46px;border:0;border-radius:50%;background:linear-gradient(145deg,#fff,#ffe8f1);color:#30202a;cursor:pointer;font-size:14px;box-shadow:0 7px 18px #0005}
+.music .play:active{transform:scale(.94)}
+.music:after{content:"BIRTHDAY • LITTLE SOUNDTRACK";position:absolute;right:82px;bottom:7px;font:700 7px Arial;letter-spacing:2px;color:#ffffff55}
+/* ornate letter */
+.letter-frame{max-width:590px;margin:24px auto;padding:10px;border-radius:30px;background:linear-gradient(135deg,#fff,#f9e8ee);box-shadow:var(--shadow);border:1px solid #f0d8e2}.letter{position:relative;padding:42px 30px 34px;background:linear-gradient(135deg,#fffefb,#fff7f3);border-radius:23px;border:1px solid #e8d8d2;box-shadow:inset 0 0 0 2px #fff, inset 0 0 0 3px #f1e2dc}.letter:before,.letter:after{content:"♡";position:absolute;color:#e8a5bd;font-size:25px}.letter:before{top:14px;left:18px}.letter:after{bottom:12px;right:18px}.seal{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;margin:-65px auto 15px;background:#df3d7c;color:white;font-size:22px;box-shadow:0 8px 20px #df3d7c44}.salute{font:36px cursive;color:#a84d70;margin-bottom:15px}.typed{font-size:16px;line-height:2.05;white-space:pre-wrap;position:relative;z-index:1}.cursor{display:inline-block;width:2px;height:1em;background:#df3d7c;vertical-align:-2px;animation:blink .7s infinite}@keyframes blink{50%{opacity:0}}
+/* scratch */
+.scratchbox{max-width:570px;height:390px;margin:22px auto;position:relative;border-radius:28px;overflow:hidden;background:#fff;box-shadow:var(--shadow);border:8px solid #fff}.scratchbox .hidden{position:absolute;inset:0;display:grid;place-items:center;padding:38px;text-align:center;font-size:21px;line-height:1.8;color:#7d3d59;background:radial-gradient(circle at 20% 20%,#fff,#ffe7f1)}.scratchbox canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}.scratchhint{text-align:center;color:#906579}
+/* polaroid memory board */
+.memory-board{max-width:700px;margin:22px auto;display:grid;grid-template-columns:repeat(2,1fr);gap:18px 14px}.polaroid{background:#fff;padding:9px 9px 14px;border-radius:3px;box-shadow:0 15px 30px rgba(65,31,43,.16);transform:rotate(var(--r));transition:.25s;cursor:pointer;position:relative}.polaroid:nth-child(2n){--r:1.3deg}.polaroid:nth-child(2n+1){--r:-1.1deg}.polaroid:hover{transform:translateY(-4px) rotate(0)}.polaroid img{display:block;width:100%;height:205px;object-fit:cover}.caption{min-height:0;max-height:0;overflow:hidden;opacity:0;transition:.35s;padding:0 5px;color:#4c3942;font-size:13px;line-height:1.45;text-align:center}.polaroid.open .caption{max-height:100px;opacity:1;padding-top:9px}.caption b{display:block;color:#8b4564;font-size:14px;margin-bottom:2px}.tapnote{text-align:center;font:11px Arial;letter-spacing:1px;text-transform:uppercase;color:#aa7188;margin-top:12px}.memory-next{margin-top:22px}
+/* cake — prettier bakery-style centerpiece */
+.cake-scene{max-width:600px;margin:26px auto;padding:24px 10px 8px;text-align:center;position:relative}
+.cake-glow{position:absolute;inset:18px 10px 0;border-radius:50%;background:radial-gradient(circle,rgba(255,188,215,.38),transparent 62%);filter:blur(5px)}
+.cake3d{width:330px;height:270px;margin:auto;position:relative;z-index:1;filter:drop-shadow(0 25px 22px rgba(91,35,57,.16))}
+.plate{position:absolute;bottom:8px;left:10px;width:310px;height:34px;border-radius:50%;background:linear-gradient(#fff,#f5dce8);border:2px solid #c47798;box-shadow:0 7px 0 #ffffff88}
+.tier2{position:absolute;left:35px;bottom:34px;width:260px;height:118px;border:3px solid #a84d72;border-radius:28px 28px 35px 35px;background:linear-gradient(180deg,#ffd3e4 0%,#ef8db3 42%,#d8588e 100%);overflow:visible;box-shadow:inset 0 8px 15px #fff8, inset 0 -12px 18px #9e3d65aa}
+.tier2:before{content:"";position:absolute;left:22px;right:22px;top:-31px;height:55px;border-radius:50%;background:linear-gradient(#fffafd,#ffdce9);border:3px solid #a84d72;box-shadow:inset 0 -8px 10px #e9a2bb}
+.tier2:after{content:"";position:absolute;left:0;right:0;top:18px;height:28px;border-radius:50%;background:linear-gradient(#fff,#ffeaf2);border-bottom:3px solid #c96b91}
+.drip{position:absolute;left:58px;bottom:143px;width:214px;height:34px;background:#fffafd;border:3px solid #c96b91;border-radius:50%;z-index:2;box-shadow:0 2px 0 #fff}
+.drip i{position:absolute;width:18px;height:31px;background:#fffafd;border-bottom:3px solid #c96b91;border-radius:0 0 12px 12px}
+.drip i:nth-child(1){left:30px}.drip i:nth-child(2){left:95px;height:25px}.drip i:nth-child(3){right:28px;height:29px}
+.candle2{position:absolute;left:145px;bottom:164px;width:42px;height:76px;border-radius:11px;border:3px solid #a84d72;background:repeating-linear-gradient(135deg,#fff 0 10px,#ef5c96 10px 20px);z-index:5;box-shadow:0 6px 12px #8d365c33}
+.candle2:before{content:"";position:absolute;left:50%;top:-11px;width:3px;height:12px;background:#5a3741;transform:translateX(-50%)}
+.flame2{position:absolute;left:153px;bottom:233px;width:25px;height:35px;background:radial-gradient(circle at 65% 70%,#fff7b0 0 20%,#ffd25e 21% 60%,#f39a36 61%);border-radius:60% 40% 60% 40%;transform:rotate(45deg);animation:flicker .55s infinite alternate;z-index:6;box-shadow:0 0 22px #ffd76a}
+@keyframes flicker{to{transform:rotate(45deg) scale(1.14)}}
+.wish{font:22px cursive;color:#9b4d70;margin-top:3px;position:relative;z-index:2}
+/* luxury ring reveal */
+.gift-wrap{max-width:700px;margin:26px auto;text-align:center;perspective:1200px}
+.gift-stage{height:320px;position:relative}
+.woodfloor{position:absolute;left:8%;right:8%;bottom:18px;height:38px;border-radius:50%;background:radial-gradient(ellipse,#d6b0a0,#f5e9e4 66%,transparent 72%);filter:blur(.2px)}
+.ringbox{position:absolute;left:50%;bottom:38px;transform:translateX(-50%);width:250px;height:175px;z-index:2}
+.boxbase{position:absolute;left:10px;right:10px;bottom:0;height:100px;border-radius:16px 16px 25px 25px;background:linear-gradient(145deg,#a86f4d 0%,#70442f 45%,#4a2b22 100%);box-shadow:0 22px 38px rgba(67,31,22,.30),inset 0 1px 0 #fff4;border:2px solid #482a20}
+.boxbase:before{content:"";position:absolute;left:20px;right:20px;top:14px;height:45px;border-radius:10px;background:linear-gradient(#f2e5dc,#d9c4b6);box-shadow:inset 0 8px 14px #b59a8d55}
+.boxbase:after{content:"OUR LITTLE STORY ♡";position:absolute;left:0;right:0;bottom:13px;text-align:center;color:#e5cabb;font:700 9px Arial;letter-spacing:2.5px}
+.boxlid{position:absolute;left:0;right:0;bottom:78px;height:66px;border-radius:16px 16px 7px 7px;background:linear-gradient(145deg,#b47a56,#6a3d2c 80%);transform-origin:50% 100%;transition:1.05s cubic-bezier(.2,.8,.2,1);z-index:5;border:2px solid #482a20;box-shadow:0 8px 18px #3d211a55}
+.boxlid:after{content:"";position:absolute;inset:8px;border:1px solid #e0b79e55;border-radius:10px}
+.cushion{position:absolute;left:30px;right:30px;bottom:35px;height:42px;border-radius:50%;background:radial-gradient(ellipse,#f7eee9,#d8c6bc);z-index:2;box-shadow:inset 0 -7px 12px #9e887e44}
+.ringgold{position:absolute;left:50%;bottom:54px;width:76px;height:76px;border:10px solid #e7b93e;border-radius:50%;z-index:6;transform:translate(-50%,28px) scale(.35);opacity:0;transition:1.15s cubic-bezier(.18,.9,.2,1);filter:drop-shadow(0 4px 10px #ffd85c)}
+.ringgold:before{content:"";position:absolute;left:11px;top:-31px;width:34px;height:34px;background:linear-gradient(135deg,#fff,#fff9e6);border:5px solid #e7b93e;transform:rotate(45deg);border-radius:9px;box-shadow:0 0 22px #ffe98c}
+.gift-stage.open .boxlid{transform:rotateX(72deg) translateY(-10px)}
+.gift-stage.open .ringgold{transform:translate(-50%,-34px) scale(1.08);opacity:1}
+.spark{position:absolute;width:8px;height:8px;border-radius:50%;background:#ffd86b;box-shadow:0 0 15px #ffd86b;opacity:0}
+.gift-stage.open .spark{animation:spark 1.8s ease-out forwards}
+.s1{left:23%;top:34%}.s2{left:75%;top:28%;animation-delay:.2s!important}.s3{left:18%;top:55%;animation-delay:.4s!important}.s4{right:16%;top:55%;animation-delay:.6s!important}
+@keyframes spark{0%{opacity:0;transform:scale(.2)}25%{opacity:1}100%{opacity:0;transform:translateY(-50px) scale(1.6)}}
+.yesno{display:flex;gap:12px;max-width:540px;margin:20px auto}.yesno button{flex:1;padding:15px;border:0;border-radius:16px;font:bold 12px Arial;cursor:pointer;box-shadow:0 5px 0 #c7a7b6}.yes{background:#df3d7c;color:#fff}.no{background:#fff;color:#7c4b60;border:1px solid #dfc6d1!important}.answer{text-align:center;color:#8a526a;font-weight:bold;min-height:26px}
+/* yes reveal: four photos around a floating ring */
+.reveal{display:none;max-width:900px;margin:28px auto 0;position:relative;background:radial-gradient(circle at 50% 48%,#9c725b 0,#6f4939 38%,#3e2925 100%);border-radius:30px;padding:28px 14px 36px;overflow:hidden;box-shadow:0 30px 80px rgba(57,28,22,.28)}
+.reveal.show{display:block;animation:revealIn .7s ease both}
+@keyframes revealIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.reveal:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 48%,rgba(255,214,158,.28),transparent 30%),radial-gradient(circle at 50% 50%,transparent 30%,rgba(255,255,255,.04) 31% 31.5%,transparent 32%);pointer-events:none}
+.reveal-title{position:relative;text-align:center;color:#ffe6d2;font:13px Arial;letter-spacing:3px;text-transform:uppercase;margin-bottom:10px}
+.photo-ring-scene{position:relative;max-width:700px;height:410px;margin:auto}
+.photo-polaroid{position:absolute;width:155px;background:#fff;padding:7px 7px 25px;box-shadow:0 16px 35px rgba(0,0,0,.32);transform:rotate(var(--rot));z-index:2;cursor:pointer;transition:.25s}
+.photo-polaroid:hover{transform:rotate(0) translateY(-5px)}
+.photo-polaroid img{width:100%;height:145px;display:block;object-fit:cover}
+.photo-polaroid span{display:block;text-align:center;font:10px Arial;color:#49353a;margin-top:7px}
+.photo-polaroid .reveal-text{max-height:0;overflow:hidden;opacity:0;transition:.3s;line-height:1.35}
+.photo-polaroid.open .reveal-text{max-height:50px;opacity:1}
+.rp1{left:5%;top:34px;--rot:-8deg}.rp2{right:5%;top:25px;--rot:7deg}.rp3{left:12%;bottom:14px;--rot:-6deg}.rp4{right:11%;bottom:8px;--rot:6deg}
+.center-ring{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:130px;height:130px;z-index:4;filter:drop-shadow(0 10px 18px #1f0f0bcc);animation:ringFloat 2.5s ease-in-out infinite}
+.center-ring:before{content:"";position:absolute;inset:5px;border-radius:50%;border:2px solid #ffe8a1aa;box-shadow:0 0 35px #ffd76b66}
+.center-ring:after{content:"";position:absolute;left:47px;top:6px;width:42px;height:42px;border:7px solid #e9bb43;border-radius:50%;box-shadow:0 0 18px #ffe98c}
+.center-jewel{position:absolute;left:49px;top:0;width:35px;height:35px;z-index:2}
+.center-jewel i{display:block;width:30px;height:30px;border:5px solid #e9bb43;background:linear-gradient(135deg,#fff,#fff5c9);transform:rotate(45deg);border-radius:8px;box-shadow:0 0 20px #fff4b0}
+@keyframes ringFloat{50%{transform:translate(-50%,-58%) scale(1.05)}}
+.reveal-caption{position:relative;text-align:center;color:#ffe6d2;font:25px cursive;margin:14px 0 0}
+.after-letter{display:none;max-width:620px;margin:22px auto 0;background:linear-gradient(135deg,#fffdf9,#fff2f7);border-radius:25px;padding:28px 25px;box-shadow:0 20px 60px rgba(0,0,0,.18);border:1px solid #efd6e0;position:relative}
+.after-letter.show{display:block;animation:in .6s ease both}
+.after-letter h2{text-align:center;font:36px cursive;color:#a94f72;margin:0 0 12px}
+.after-letter p{line-height:1.85;color:#59434c}
+.after-letter .signature{text-align:right;font:26px cursive;color:#a94f72}
+/* final pages */
+.final-letter{max-width:620px;margin:24px auto;background:linear-gradient(135deg,#fffefb,#fff4f8);border:1px solid #ead9df;border-radius:25px;padding:34px 28px;box-shadow:var(--shadow);line-height:2;position:relative}.final-letter:before{content:"✦  ♡  ✦";display:block;text-align:center;color:#d982a1;letter-spacing:8px;margin-bottom:10px}.final-letter h2{font:38px cursive;color:#a84d70;margin-top:0;text-align:center}.final-photo{max-width:560px;margin:20px auto;border:11px solid #fff;box-shadow:var(--shadow);border-radius:18px;overflow:hidden}.final-photo img{display:block;width:100%;height:390px;object-fit:cover}
+@media(max-width:600px){
+.memory-board{grid-template-columns:1fr 1fr;gap:14px 10px}.polaroid img{height:180px}
+.photo-ring-scene{height:430px}.photo-polaroid{width:128px}.photo-polaroid img{height:120px}
+.center-ring{width:125px;height:125px}.rp1{left:1%;top:28px}.rp2{right:1%;top:20px}.rp3{left:5%;bottom:7px}.rp4{right:5%;bottom:0}
+.scratchbox{height:350px}.final-photo img{height:330px}.letter{padding:40px 23px 30px}
+.cake3d{transform:scale(.9);transform-origin:center top;height:250px}.cake-scene{padding-top:16px}
+.gift-stage{height:300px}.ringbox{transform:translateX(-50%) scale(.9);transform-origin:center bottom}
+.music{border-radius:25px;padding:11px 12px}.disc{width:54px;height:54px}.music:after{display:none}
+} </style>
+</head>
+<body>
+<section id="p0" class="page active">
+  <div class="eyebrow">a tiny birthday world made just for you</div>
+  <img class="panda" src="panda.svg" alt="cute hugging panda">
+  <h1 class="title">Something special<br><span class="script">is waiting ♡</span></h1>
+  <p class="sub">Birthday countdown • 12 October 2026</p>
+  <div id="countdown" style="font:700 clamp(54px,15vw,110px) Georgia,serif;letter-spacing:4px;margin:34px auto 18px;text-align:center;color:#a84d70;text-shadow:0 8px 30px #a84d7030">05</div>
+  <p id="countdownNote" class="sub">Get ready… ✨</p>
+  <button class="btn" id="testStart" onclick="go(1)" style="display:none">START THE SURPRISE →</button>
+  <div class="navdots">● ○ ○ ○ ○ ○ ○ ○ ○</div>
+</section>
+
+<section id="p1" class="page">
+  <div class="eyebrow">a tiny birthday world made just for you</div>
+  <img class="panda" src="panda.svg" alt="cute hugging panda">
+  <h1 class="title">Happy Birthday<br><span class="script">Madam Ji ♡</span></h1>
+  <p class="sub">Aaj ka din thoda extra special hai… kyunki aaj tumhara birthday hai. 🎀</p>
+  <div class="music" id="musicBox"><div class="disc"></div><div class="mmeta"><b>For you ♡</b><small><span id="cur">0:00</span> · <span id="dur">0:00</span></small><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><button class="play" id="play">▶</button></div>
+  <button class="btn" onclick="go(2)">START THE LITTLE SURPRISE →</button>
+  <div class="navdots">● ○ ○ ○ ○ ○ ○ ○</div>
+</section>
+
+<section id="p2" class="page">
+  <div class="eyebrow">a little secret</div><h1 class="title">Something is<br><span class="script">hidden ♡</span></h1>
+  <p class="sub">Thoda sa scratch karo… jo reveal hoga, woh sirf tumhare liye hai. ✨</p>
+  <div class="scratchbox"><div class="hidden">Tumhari presence ordinary moments ko bhi special memory bana deti hai. 💗<br><br><small>— just a little note for you</small></div><canvas id="scratch"></canvas></div>
+  <p id="scratchHint" class="scratchhint">Pink layer ko scratch karo to reveal the note.</p>
+  <button id="scratchNext" class="btn locked" onclick="go(3)">READ MY LETTER →</button>
+  <div class="navdots">○ ● ○ ○ ○ ○ ○ ○</div>
+</section>
+
+<section id="p3" class="page">
+  <div class="eyebrow">from the heart</div><h1 class="title">A little <span class="script">letter ♡</span></h1>
+  <div class="letter-frame"><div class="letter"><div class="seal">♡</div><div class="salute">My Madam Ji,</div><div id="typed" class="typed"></div></div></div>
+  <button class="btn" onclick="go(4)">OPEN THE MEMORIES →</button>
+  <div class="navdots">○ ○ ● ○ ○ ○ ○ ○</div>
+</section>
+
+<section id="p4" class="page">
+  <div class="eyebrow">little memories</div><h1 class="title">Our little <span class="script">moments ♡</span></h1>
+  <p class="sub">Har photo ke neeche ek chhoti si baat hai. <b>Photo par tap karo</b> aur caption reveal hoga. 🥹</p>
+  <div class="memory-board">
+    <div class="polaroid" onclick="togglePolaroid(this)"><img src="photo1.jpg"><div class="caption"><b>That first little memory</b>Bas ek chhota sa moment… lekin yaad rehne ke liye kaafi. ♡</div><div class="tapnote">tap photo</div></div>
+    <div class="polaroid" onclick="togglePolaroid(this)"><img src="photo3.jpg"><div class="caption"><b>That random moment</b>Planned kuch nahi tha, phir bhi wahi moment special ban gaya. ✦</div><div class="tapnote">tap photo</div></div>
+    <div class="polaroid" onclick="togglePolaroid(this)"><img src="photo5.jpg"><div class="caption"><b>The silly one</b>Thodi masti, thodi pagalpan aur bahut saari hasi. ☁</div><div class="tapnote">tap photo</div></div>
+    <div class="polaroid" onclick="togglePolaroid(this)"><img src="photo7.jpg"><div class="caption"><b>The smile</b>Kuch smiles ko reason ki zaroorat nahi hoti… bas mood better ho jata hai. ♡</div><div class="tapnote">tap photo</div></div>
+    <div class="polaroid" onclick="togglePolaroid(this)"><img src="photo9.jpg"><div class="caption"><b>The little things</b>Badi cheezein nahi, chhoti-chhoti baatein hi sabse zyada yaad rehti hain. ✿</div><div class="tapnote">tap photo</div></div>
+    <div class="polaroid" onclick="togglePolaroid(this)"><img src="photo11.jpg"><div class="caption"><b>One to keep forever</b>Ye wali memory favourite folder mein save kar dene layak hai. ∞</div><div class="tapnote">tap photo</div></div>
+  </div>
+  <button class="btn memory-next" onclick="go(5)">THERE'S A CAKE WAITING →</button>
+  <div class="navdots">○ ○ ○ ● ○ ○ ○ ○</div>
+</section>
+
+<section id="p5" class="page">
+  <div class="eyebrow">make a wish</div><h1 class="title">Your birthday <span class="script">cake</span></h1><p class="sub">A little prettier, a little sweeter… just for your birthday. ✨</p>
+  <div class="cake-scene"><div class="cake-glow"></div><div class="cake3d"><div class="flame2" id="flame"></div><div class="candle2"></div><div class="drip"><i></i><i></i><i></i></div><div class="tier2"></div><div class="plate"></div></div><div id="wish" class="wish">Make your little birthday wish… 💗</div></div>
+  <button class="btn" onclick="makeWish()">MAKE A WISH ✨</button><button id="cakeNext" class="btn locked" onclick="go(6)">ONE MORE LITTLE SURPRISE →</button>
+  <div class="navdots">○ ○ ○ ○ ● ○ ○ ○</div>
+</section>
+
+<section id="p6" class="page">
+  <div class="eyebrow">the last little surprise</div><h1 class="title">A gift,<br><span class="script">only for you ♡</span></h1><p class="sub">Tap the box… slowly. 💗</p>
+  <div class="gift-wrap"><div id="giftStage" class="gift-stage"><div class="woodfloor"></div><div class="spark s1"></div><div class="spark s2"></div><div class="spark s3"></div><div class="spark s4"></div><div class="ringbox"><div class="cushion"></div><div class="boxbase"></div><div class="ringgold"></div><div class="boxlid"></div></div></div><div class="reveal-caption">For you… a tiny little surprise. 💕</div></div>
+  <div class="yesno"><button class="yes" onclick="answer('YES')">YES ♡</button><button class="no" onclick="answer('NO')">NO</button></div><div id="answer" class="answer"></div>
+  <div id="reveal" class="reveal"><div class="reveal-title">you said yes ♡</div><div class="photo-ring-scene"><div class="photo-polaroid rp1" onclick="toggleRevealCard(this)"><img src="photo2.jpg"><span class="reveal-text">ek chhoti si yaad ♡</span></div><div class="photo-polaroid rp2" onclick="toggleRevealCard(this)"><img src="photo4.jpg"><span class="reveal-text">tumhari smile ✦</span></div><div class="photo-polaroid rp3" onclick="toggleRevealCard(this)"><img src="photo8.jpg"><span class="reveal-text">just one more memory</span></div><div class="photo-polaroid rp4" onclick="toggleRevealCard(this)"><img src="photo10.jpg"><span class="reveal-text">keep this one close ♡</span></div><div class="center-ring"><div class="center-jewel"><i></i></div></div></div><div class="reveal-caption">I knew it… that little smile was the answer. 💗</div></div>
+  <div id="afterLetter" class="after-letter"><h2>I knew it. ♡</h2><p>Honestly, mujhe pehle se pata tha ki tum itni easily is little surprise ko ignore nahi karogi. 😭💗</p><p>Ye ring bas ek cute sa symbol hai — ki kuch memories, kuch log aur kuch moments life mein thodi extra special jagah bana lete hain.</p><p>Bas ek promise: hamesha khush rehna, smile karti rehna aur apni life ko apne way mein beautiful banana. 🎀</p><div class="signature">— from your little surprise ♡</div><button class="btn" onclick="go(7)">READ ONE LAST LETTER →</button></div>
+  <div class="navdots">○ ○ ○ ○ ○ ● ○ ○</div>
+</section>
+
+<section id="p7" class="page">
+  <div class="eyebrow">one last little moment</div><h1 class="title">From my <span class="script">heart ♡</span></h1>
+  <div class="final-letter"><h2>My Madam Ji,</h2><p>Happy Birthday once again. 💗 Aaj ke din bas itna kehna hai ki tum hamesha khush raho, aise hi smile karti raho aur life mein jo bhi dreams hain woh pure ho.</p><p>Tum meri life mein ek bahut special person ho. Hamari hasi-mazaak, random conversations, chhoti fights aur phir normal ho jaana — ye sab memories mere liye genuinely precious hain. 🫶</p><p>Kabhi bhi udaas ya stressed ho, toh ye yaad rakhna ki tumhari smile kisi ka din better bana sakti hai. Isliye apna khayal rakhna, time par khana khana aur unnecessary tension bilkul nahi lena.</p><p>Aaj birthday hai, toh aaj ke din bas smile karna allowed hai. 🎀</p><div style="text-align:right;font:28px cursive;color:#a84d70">— someone who cares ♡</div></div>
+  <button class="btn" onclick="go(8)">ONE FINAL PAGE →</button><div class="navdots">○ ○ ○ ○ ○ ○ ● ○</div>
+</section>
+
+<section id="p8" class="page">
+  <div class="eyebrow">the final page</div><h1 class="title">Happy Birthday<br><span class="script">Madam Ji ♡</span></h1><div class="final-photo"><img src="photo11.jpg" alt="birthday memory"></div>
+  <div class="final-letter"><h2>Keep smiling. ♡</h2><p>Ye little website perfect nahi ho sakti, but isme jo feelings aur memories hain, woh real hain. Thank you for being a beautiful part of so many little moments. 💗</p><p style="text-align:center;font-size:19px">May your days stay soft, happy and full of reasons to smile. ✨</p><div style="text-align:center;font:32px cursive;color:#a84d70">Happy Birthday ♡</div></div><img class="panda" style="width:250px;margin-top:10px" src="panda.svg" alt="cute panda"><div class="navdots">○ ○ ○ ○ ○ ○ ○ ●</div>
+</section>
+
+<div id="testPanel" style="display:none;position:fixed;z-index:9999;right:12px;bottom:12px;max-width:300px;padding:14px;border-radius:18px;background:#221823ee;color:#fff;box-shadow:0 18px 50px #0005;font:12px Arial,sans-serif;backdrop-filter:blur(12px)">
+<b style="font-size:14px">🧪 TEST MODE</b><div style="opacity:.75;margin:5px 0 9px">Jump to any page without waiting for the countdown.</div>
+<div id="testLinks" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px"></div>
+<button onclick="document.getElementById('testPanel').style.display='none'" style="margin-top:9px;width:100%;border:0;border-radius:10px;padding:7px">Close</button>
+</div>
+<audio id="audio" src="music.mp3" preload="metadata" loop></audio>
+<script>
+const audio=document.getElementById('audio'),musicBox=document.getElementById('musicBox'),play=document.getElementById('play');
+let testMode=new URLSearchParams(location.search).get('test')==='1';
+if(testMode){document.getElementById('testPanel').style.display='block';const links=document.getElementById('testLinks');for(let n=0;n<=8;n++){const b=document.createElement('button');b.textContent='P'+n;b.style.cssText='border:0;border-radius:10px;padding:7px;cursor:pointer';b.onclick=()=>go(n);links.appendChild(b)}document.getElementById('testStart').style.display='inline-block'}
+
+function fmt(s){return isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00'}
+play.addEventListener('click',async()=>{try{if(audio.paused){await audio.play();play.textContent='Ⅱ';musicBox.classList.add('playing')}else{audio.pause();play.textContent='▶';musicBox.classList.remove('playing')}}catch(e){}});
+audio.addEventListener('loadedmetadata',()=>document.getElementById('dur').textContent=fmt(audio.duration));audio.addEventListener('timeupdate',()=>document.getElementById('cur').textContent=fmt(audio.currentTime));
+function go(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));const p=document.getElementById('p'+n);if(!p)return;p.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(n===1)startMainMusic();if(n===2)initScratch();if(n===3)typeLetter()}
+async function startMainMusic(){try{if(audio.paused){await audio.play();play.textContent='Ⅱ';musicBox.classList.add('playing')}}catch(e){/* browser may require a gesture; the intro button is a user gesture */}}
+(function setupCountdown(){const el=document.getElementById('countdown'),note=document.getElementById('countdownNote'),start=document.getElementById('testStart');if(!el)return;const target=new Date('2026-10-12T00:00:00+05:30').getTime();function tick(){const now=Date.now(),d=Math.max(0,target-now);if(testMode){el.textContent='TEST';note.textContent='Test mode active — use the panel to inspect every page.';return}if(d<=0){el.textContent='01';note.textContent='Happy Birthday! ♡';start.style.display='inline-block';return}const total=Math.floor(d/1000),days=Math.floor(total/86400),hours=Math.floor(total%86400/3600),mins=Math.floor(total%3600/60),secs=total%60;el.textContent=days>0?String(days).padStart(2,'0')+'d':String(secs).padStart(2,'0');note.textContent=days>0?`${days} days • ${String(hours).padStart(2,'0')}h ${String(mins).padStart(2,'0')}m left`:`${hours}h ${mins}m ${secs}s left`;if(d<=5000)el.textContent=String(Math.max(1,Math.ceil(d/1000)));setTimeout(tick,250)}tick()})();
+let typedDone=false;function typeLetter(){if(typedDone)return;typedDone=true;const el=document.getElementById('typed');const text=`Aaj ka din sirf tumhara hai. 💗\n\nMain bas itna chahta hoon ki tum hamesha khush raho, aise hi smile karti raho aur life mein jo bhi dreams hain woh pure ho.\n\nTum meri life mein ek bahut special person ho, isliye tumhari chhoti-chhoti baatein bhi yaad reh jaati hain. Hamari hasi-mazaak, random conversations, fights aur phir normal ho jaana — sab precious memories hain. 🫶\n\nKabhi bhi udaas ya stressed ho, toh ye yaad rakhna ki tumhari smile genuinely kisi ka din better bana sakti hai. Isliye apna khayal rakhna aur unnecessary tension bilkul nahi lena.\n\nAaj birthday hai, toh aaj ke din bas smile karna allowed hai. 🎀\n\nOnce again, Happy Birthday meri Madam Ji. 💗🎂`;let i=0;(function tick(){if(i<=text.length){el.innerHTML=text.slice(0,i)+'<span class="cursor"></span>';i++;setTimeout(tick,16)}})()}
+let scratchInit=false;function initScratch(){if(scratchInit)return;scratchInit=true;const c=document.getElementById('scratch'),box=c.parentElement,ctx=c.getContext('2d');function resize(){c.width=box.clientWidth*2;c.height=box.clientHeight*2;ctx.setTransform(2,0,0,2,0,0);ctx.globalCompositeOperation='source-over';ctx.fillStyle='#d986a7';ctx.fillRect(0,0,box.clientWidth,box.clientHeight);ctx.fillStyle='#ffe2ed';ctx.font='700 24px Arial';ctx.textAlign='center';ctx.fillText('SCRATCH HERE ♡',box.clientWidth/2,box.clientHeight/2)}resize();window.addEventListener('resize',resize);let down=false,marks=0;function point(e){const r=c.getBoundingClientRect(),t=e.touches?e.touches[0]:e;return{x:t.clientX-r.left,y:t.clientY-r.top}}function draw(e){if(!down)return;e.preventDefault();const p=point(e);ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(p.x,p.y,34,0,Math.PI*2);ctx.fill();marks++;if(marks%10===0){const d=ctx.getImageData(0,0,c.width,c.height).data;let clear=0;for(let i=3;i<d.length;i+=4)if(d[i]<30)clear++;if(clear/(d.length/4)>.42){document.getElementById('scratchNext').classList.remove('locked');document.getElementById('scratchNext').classList.add('ready');document.getElementById('scratchHint').textContent='Unlocked! Ab letter ke liye next tap karo. 💗'}}}c.addEventListener('mousedown',()=>down=true);window.addEventListener('mouseup',()=>down=false);c.addEventListener('mousemove',draw);c.addEventListener('touchstart',e=>{down=true;draw(e)},{passive:false});c.addEventListener('touchmove',draw,{passive:false});c.addEventListener('touchend',()=>down=false)}
+function toggleRevealCard(card){card.classList.toggle('open')}
+function togglePolaroid(card){document.querySelectorAll('.polaroid').forEach(x=>{if(x!==card)x.classList.remove('open')});card.classList.toggle('open')}
+function makeWish(){document.getElementById('wish').textContent='Wish made… ✨💗';document.getElementById('flame').style.display='none';const n=document.getElementById('cakeNext');n.classList.remove('locked');n.classList.add('ready')}
+function answer(a){const stage=document.getElementById('giftStage'),reveal=document.getElementById('reveal'),after=document.getElementById('afterLetter');if(a==='YES'){document.getElementById('answer').textContent='Wait… there is something else. 💗';stage.classList.add('open');reveal.classList.add('show');setTimeout(()=>after.classList.add('show'),2200)}else{document.getElementById('answer').innerHTML='Are you sure? 🥺<br><button class="btn" style="margin-top:10px" onclick="answer('RETRY')">TRY AGAIN ♡</button>';stage.classList.remove('open');reveal.classList.remove('show');after.classList.remove('show')}
+if(a==='RETRY'){document.getElementById('answer').textContent='Okay… one more look. 💗';}}
+</script>
+</body></html>
